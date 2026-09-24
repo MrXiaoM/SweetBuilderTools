@@ -40,13 +40,13 @@ dependencies {
     compileOnly("me.clip:placeholderapi:2.12.3")
     compileOnly("com.github.MascusJeoraly:LanguageUtils:1.9")
 
-    compileOnly("net.momirealms:craft-engine-bukkit:26.8.1")
-    compileOnly("net.momirealms:craft-engine-core:26.8.1")
+    compileOnly("net.momirealms:craft-engine-bukkit:26.9.1")
+    compileOnly("net.momirealms:craft-engine-core:26.9.1")
 
     base.library(LibraryHelper.adventure("4.25.0"))
     base.collectPluginHolders()
 
-    implementation("de.tr7zw:item-nbt-api:2.16.0")
+    implementation("de.tr7zw:item-nbt-api:2.16.1")
     for (artifact in pluginBaseModules) {
         implementation("$artifact")
     }
