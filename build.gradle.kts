@@ -9,7 +9,7 @@ plugins {
 
 buildscript {
     repositories.mavenCentral()
-    dependencies.classpath("top.mrxiaom:LibrariesResolver-Gradle:1.8.1")
+    dependencies.classpath("top.mrxiaom:LibrariesResolver-Gradle:1.8.3")
 }
 val base = LibraryHelper(project)
 extra["base"] = base
@@ -40,8 +40,8 @@ dependencies {
     compileOnly("me.clip:placeholderapi:2.12.3")
     compileOnly("com.github.MascusJeoraly:LanguageUtils:1.9")
 
-    compileOnly("net.momirealms:craft-engine-bukkit:26.9.1")
-    compileOnly("net.momirealms:craft-engine-core:26.9.1")
+    compileOnly("net.momirealms:craft-engine-bukkit:26.11")
+    compileOnly("net.momirealms:craft-engine-core:26.11")
 
     base.library(LibraryHelper.adventure("4.25.0"))
     base.collectPluginHolders()
