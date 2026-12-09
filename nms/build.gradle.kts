@@ -39,7 +39,7 @@ subprojects {
 dependencies {
     compileOnly(base.modules.actions)
     compileOnly(base.depend.annotations)
-    compileOnly("de.tr7zw:item-nbt-api:2.16.1")
+    compileOnly("de.tr7zw:item-nbt-api:2.16.2")
     for (module in subprojects) {
         compileOnly(module)
     }
